@@ -200,7 +200,7 @@ Bu proje **MIT Lisansı** altında korunmaktadır. Ticari projelerde kullanımı
 
 <div align="center">
 
-*Okyanusların sessizliğini bozmadan, onların sesini duyuyoruz. Gelecek için, denizler için.* 🌊🦾�
+*Okyanusların sessizliğini bozmadan, onların sesini duyuyoruz. Gelecek için, denizler için.* 🌊🦾•
 
 </div>
 
